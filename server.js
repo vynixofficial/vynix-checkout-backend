@@ -13,9 +13,9 @@ const app = express();
 ========================================================= */
 
 const ALLOWED_ORIGINS = [
-  'https://www.vynix.co.in',
-  'https://vynix.co.in',
-  'https://q5mxkn-w7.myshopify.com'
+  'https://www.animesense.store',
+  'https://animesense.store',
+  'https://k71xd4-p3.myshopify.com'
 ];
 
 app.use(
